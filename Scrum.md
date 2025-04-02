@@ -1,6 +1,9 @@
 # Description
 In this project we decided to use Scrum as agile development system with some minor reductions / changes to reduce the overall overhead from meetings and meeting preparation.
 
+- Sprint duration: 3 Weeks
+- Retrospective after each sprint.
+
 # Rituals
 To reduce overhead the following scrum rituals have been chosen:
 - Weekly 
