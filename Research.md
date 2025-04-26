@@ -15,4 +15,166 @@ Here all the research for this project is documented. The following pages contai
 
 # Market research
 
+# Engage365
+
+## Category
+Employee engagement and development
+
+## Target group
+Companies and organizations that use Microsoft 365 in particular
+
+### Target group approach
+- German: "Du" form
+- Professional wording
+
+## Use cases
+### Employee check-in
+ - Regular, structured exchange between employees and managers
+ - Active questions about successes, challenges and feedback
+ - Promotion of communication and development culture
+
+### Employee recognition
+- Kudos notifications with @mentioning Teams channel
+- Tracking of recognitions by the tool - Creation of statistics on the frequency and quality of feedback
+- Improving the quality of feedback
+### Feedback
+- Automatic generation of feedback suggestions from check-ins
+- Support for managers in giving individual, constructive feedback
+- Improving the quality of feedback
+
+### Sentiment analysis
+ - Automatic analysis of sentiment based on check-in data - By-product of the check-in data In data
+ - By-product of check-ins
+ - Support for personnel development and team well-being
+
+## Peer recognition
+### Public posts
+ - @mentions in the Microsoft Teams channel
+ - Visible for teams or larger groups
+ - Promotion of an open culture of appreciation
+### Integration
+- Direct integration in Microsoft Teams
+### Public visibility
+- Visibility for colleagues and managers: colleagues and managers
+
+![alt text](image-5.png)
+
+Quellen: https://zensai.com/de/engage365/
+
+
+# Empuls
+
+## Category
+Employee engagement and recognition
+
+## Target group
+Companies and organizations of all sizes looking for a platform for employee engagement and recognition
+### Target group approach
+- Fully integrated, no active requests from the platform
+
+## Use cases
+### Employee recognition and rewards
+- Various ways to recognize employees, including rewards, awards and thank you cards (peer to peer, peer to group)
+- Prizes awarded by a jury based on nominations
+- Automated recognition by the system (e.g. birthday greetings, welcome messages, anniversaries) 
+
+### Perks and benefits
+- Vouchers for tax benefits
+- Employee discounts
+- Salary advance
+
+### Surveys and feedback
+- Understand employee satisfaction
+- Hire-to-retire feedback
+
+### Community - Social intranet
+- Share company news
+- Celebrate successes
+
+## Peer recognition
+### Public posts
+- Recognition and thanks are shared as public posts
+- Employees can recognize colleagues through posts, awards or virtual posts: inside through posts, awards or virtual badges - visible to teams and departments
+### Integration
+- Empuls is seamlessly integrated into popular tools such as Microsoft Teams, Slack or other platforms.
+
+### Public visibility
+- Visibility for colleagues and managers
+- Social intranet with comment function
+
+## Screenshots:
+![alt text](image-3.png)
+![alt text](image-4.png)
+
+Quellen: https://www.empuls.io/de
+
+# gThanks
+
+## Category
+Employee recognition
+
+## Target group
+Google employees
+
+### Target group approach
+
+## Use Cases
+### Recognition of colleagues
+- Kudos can be awarded to individuals
+- Alternatively, peer bonuses can also be awarded
+- Peer bonuses are monetary rewards, that can be awarded by one team member to another team member
+- Everyone has the same budget for bonuses
+- Sanity checks to avoid abuse
+
+## Peer recognition
+### Public posts
+- Kudos can be awarded publicly
+- Visible to teams or larger groups
+
+### Integration
+- Own web application integrated into Google Workspace
+  
+### Public visibility
+- Kudos are publicly visible to all employees
+
+## Screenshots:
+![alt text](image-1.png)
+
+
+Quellen: https://www.linkedin.com/pulse/how-peer-recognition-can-help-your-employee-culture-lars-siemon/, https://medium.com/@K3ARN3Y/how-google-does-peer-recognition-188446e329dd
+
+# Happify
+
+## Category
+Mental health and well-being
+
+## Target group
+- Individuals who want to improve their emotional well-being
+### Target group approach
+
+## Use cases
+
+### Emotional health
+- Science-based programs to improve emotional well-being
+- Stress management through targeted exercises and activities
+- Promotion of positive emotions and strengthening of resilience
+- Support in coping with anxiety and depressive moods
+- Building healthy habits for more satisfaction in everyday life
+
+## Peer recognition
+
+### Public posts
+- Users can share successes or positive experiences with others - Participation in community challenges with public recognition of successes 
+- Participation in community challenges with public recognition of successes
+### Integration
+- Integration with mobile devices (iOS, Android) and web platform
+- Connection to Apple Health and Google Fit possible for tracking health data
+### Public visibility
+- Success stories and progress can be shared voluntarily in the community
+
+## Screenshots:
+![alt text](image-2.png)
+
+Quellen: https://www.happify.com/
+
 # Target groups
