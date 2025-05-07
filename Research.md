@@ -18,15 +18,18 @@ Here all the research for this project is documented. The following pages contai
 - Expressing gratitude for peer support (e.g., group work, study help, exam prep)
 - Appreciation for engaging lectures or constructive feedback
 - Desire for positive communication in a stressful academic environment
+- Positiv feedback from the teaching staff
 
 **Needs:**
-- Low-barrier usage (simple posting, no login required)
+- Low-barrier usage (simple posting)
 - Option for anonymous posts
 - Visibility (public or course-related)
+- Potential integration with existing tools (e.g., Moodle, email notifications)
 
 **Barriers:**
 - “Yet another app” – digital fatigue
 - Uncertainty: Is my gratitude too personal or inappropriate?
+- What do I get out of it?
 
 ---
 
