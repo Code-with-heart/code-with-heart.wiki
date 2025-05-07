@@ -11,7 +11,7 @@ Here all the research for this project is documented. The following pages contai
 
 # General HTWG research
 
-## 📌 Target Group Analysis & User Motivation
+## Brainstorming: 📌 Target Group Analysis & User Motivation
 
 ### 🎓 Students
 **Motivations:**
@@ -60,7 +60,7 @@ Here all the research for this project is documented. The following pages contai
 
 ---
 
-## 📍 Typical Gratitude Situations at HTWG
+## Brainstorming: 📍 Typical Gratitude Situations at HTWG
 
 **Everyday situations:**
 - Support in labs or practical courses
@@ -77,13 +77,12 @@ Here all the research for this project is documented. The following pages contai
 
 ---
 
-## 📝 Initial Hypotheses on Usage Motivation
+## Brainstorming: 📝 Initial Hypotheses on Usage Motivation
 
 1. **“Gratitude motivates”** – Those who receive positive feedback are more likely to engage again.
 2. **“Public recognition strengthens community”** – A public post enhances the sense of belonging.
 3. **“Low-entry barriers drive usage”** – The simpler the access, the higher the participation.
-4. **“Rewarding behaviour increases motivation”** – The highest motivational drive a person can get is by obtaining or getting something 
-out if it. 
+4. **“Rewarding behaviour increases motivation”** – A desirable reward is a high motivational factor.
 
 # Psychology & Business psychology research
 
