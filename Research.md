@@ -11,82 +11,6 @@ Here all the research for this project is documented. The following pages contai
 
 # General HTWG research
 
-## Brainstorming: 📌 Target Group Analysis & User Motivation
-
-### 🎓 Students
-**Motivations:**
-- Expressing gratitude for peer support (e.g., group work, study help, exam prep)
-- Appreciation for engaging lectures or constructive feedback
-- Desire for positive communication in a stressful academic environment
-- Positiv feedback from the teaching staff
-
-**Needs:**
-- Low-barrier usage (simple posting)
-- Option for anonymous posts
-- Visibility (public or course-related)
-- Potential integration with existing tools (e.g., Moodle, email notifications)
-
-**Barriers:**
-- “Yet another app” – digital fatigue
-- Uncertainty: Is my gratitude too personal or inappropriate?
-- What do I get out of it?
-
----
-
-### 👩‍🏫 Teaching Staff
-**Motivations:**
-- Recognition for extra engagement beyond teaching obligations
-- Motivation from student feedback
-- Promotion of a positive teaching-learning culture
-
-**Needs:**
-- Professional look and feel, not “cheesy”
-- Potential integration with existing tools (e.g., Moodle, email notifications)
-
-**Barriers:**
-- Time constraints
-- Skepticism toward "digital emotionality"
-
----
-
-### 🧑‍💼 University Staff (e.g., administration, student assistants)
-**Motivations:**
-- Visibility for often unnoticed contributions (e.g., IT support, exam coordination)
-- Feedback as motivation in daily work
-
-**Needs:**
-- Formats for short, factual appreciation
-- Clear direction of gratitude (who is the recipient?)
-
-**Barriers:**
-- Uncertainty about value and reach
-
----
-
-## Brainstorming: 📍 Typical Gratitude Situations at HTWG
-
-**Everyday situations:**
-- Support in labs or practical courses
-- Help with thesis work
-- Friendly service in cafeteria or administration
-- Dedicated tutoring
-- Constructive feedback from lecturers
-
-**Special occasions:**
-- Completion of a project
-- End of semester
-- After grade review or exam supervision
-- Social involvement in the university environment
-
----
-
-## Brainstorming: 📝 Initial Hypotheses on Usage Motivation
-
-1. **“Gratitude motivates”** – Those who receive positive feedback are more likely to engage again.
-2. **“Public recognition strengthens community”** – A public post enhances the sense of belonging.
-3. **“Low-entry barriers drive usage”** – The simpler the access, the higher the participation.
-4. **“Rewarding behaviour increases motivation”** – A desirable reward is a high motivational factor.
-
 # Psychology & Business psychology research
 
 # Market research
@@ -255,3 +179,79 @@ Mental health and well-being
 Quellen: https://www.happify.com/
 
 # Target groups
+
+## Brainstorming: 📌 Target Group Analysis & User Motivation
+
+### 🎓 Students
+**Motivations:**
+- Expressing gratitude for peer support (e.g., group work, study help, exam prep)
+- Appreciation for engaging lectures or constructive feedback
+- Desire for positive communication in a stressful academic environment
+- Positiv feedback from the teaching staff
+
+**Needs:**
+- Low-barrier usage (simple posting)
+- Option for anonymous posts
+- Visibility (public or course-related)
+- Potential integration with existing tools (e.g., Moodle, email notifications)
+
+**Barriers:**
+- “Yet another app” – digital fatigue
+- Uncertainty: Is my gratitude too personal or inappropriate?
+- What do I get out of it?
+
+---
+
+### 👩‍🏫 Teaching Staff
+**Motivations:**
+- Recognition for extra engagement beyond teaching obligations
+- Motivation from student feedback
+- Promotion of a positive teaching-learning culture
+
+**Needs:**
+- Professional look and feel, not “cheesy”
+- Potential integration with existing tools (e.g., Moodle, email notifications)
+
+**Barriers:**
+- Time constraints
+- Skepticism toward "digital emotionality"
+
+---
+
+### 🧑‍💼 University Staff (e.g., administration, student assistants)
+**Motivations:**
+- Visibility for often unnoticed contributions (e.g., IT support, exam coordination)
+- Feedback as motivation in daily work
+
+**Needs:**
+- Formats for short, factual appreciation
+- Clear direction of gratitude (who is the recipient?)
+
+**Barriers:**
+- Uncertainty about value and reach
+
+---
+
+## Brainstorming: 📍 Typical Gratitude Situations at HTWG
+
+**Everyday situations:**
+- Support in labs or practical courses
+- Help with thesis work
+- Friendly service in cafeteria or administration
+- Dedicated tutoring
+- Constructive feedback from lecturers
+
+**Special occasions:**
+- Completion of a project
+- End of semester
+- After grade review or exam supervision
+- Social involvement in the university environment
+
+---
+
+## Brainstorming: 📝 Initial Hypotheses on Usage Motivation
+
+1. **“Gratitude motivates”** – Those who receive positive feedback are more likely to engage again.
+2. **“Public recognition strengthens community”** – A public post enhances the sense of belonging.
+3. **“Low-entry barriers drive usage”** – The simpler the access, the higher the participation.
+4. **“Rewarding behaviour increases motivation”** – A desirable reward is a high motivational factor.
