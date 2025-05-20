@@ -175,6 +175,42 @@ Poorly designed systems can lead to negative effects, such as:
 Thus, peer recognition is psychologically most beneficial when it enhances **social worth**, supports **autonomy**, and reinforces **mutual respect** within a team or organization (Grant & Gino, 2010).
 
 
+#####  References (with Secondary Citation Notes)
+
+Allen, S. (2018). The science of gratitude. Greater Good Science Center, University of California, Berkeley. [Berkeley](https://ggsc.berkeley.edu/)
+
+Deci, E. L., Koestner, R., & Ryan, R. M. (1999). A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation. Psychological Bulletin, 125(6), 627–668. [doi](https://doi.org/10.1037/0033-2909.125.6.627)
+
+Fehr, R., Fulmer, A., Awtrey, E., & Miller, J. A. (2017). The grateful workplace: A multilevel model of gratitude in organizations. Academy of Management Review, 42(2), 361–381. [doi](https://doi.org/10.5465/amr.2014.0374)
+(as a secondary citation in Allen, 2018)
+
+Festinger, L. (1954). A theory of social comparison processes. Human Relations, 7(2), 117–140. [doi](https://doi.org/10.1177/001872675400700202)
+
+Grant, A. M., & Gino, F. (2010). A little thanks goes a long way: Explaining why gratitude expressions motivate prosocial behavior. Journal of Personality and Social Psychology, 98(6), 946–955. [doi](https://doi.org/10.1037/a0017935)
+
+John, L. K., Loewenstein, G., & Rick, S. I. (2014). Cheating more for less: Upward social comparisons motivate the poorly compensated to cheat. Organizational Behavior and Human Decision Processes, 123(2), 101–109. [doi](https://doi.org/10.1016/j.obhdp.2013.08.002)
+
+Koo, M., Algoe, S. B., Wilson, T. D., & Gilbert, D. T. (2008). It’s a wonderful life: Mentally subtracting positive events improves people’s affective states, contrary to their affective forecasts. Journal of Personality and Social Psychology, 95(5), 1217–1224. [doi](https://doi.org/10.1037/a0013316)
+(as a secondary citation in Allen, 2018)
+
+Lyubomirsky, S., Sheldon, K. M., & Schkade, D. (2005). Pursuing happiness: The architecture of sustainable change. Review of General Psychology, 9(2), 111–131. [doi](https://doi.org/10.1037/1089-2680.9.2.111)
+(as a secondary citation in Allen, 2018)
+
+Rash, J. A., Matsuba, M. K., & Prkachin, K. M. (2011). Gratitude and well-being: Who benefits the most from a gratitude intervention? Applied Psychology: Health and Well-Being, 3(3), 350–369. [doi](https://doi.org/10.1111/j.1758-0854.2011.01058.x)
+(as a secondary citation in Allen, 2018)
+
+Sheldon, K. M., & Lyubomirsky, S. (2006). How to increase and sustain positive emotion: The effects of expressing gratitude and visualizing best possible selves. The Journal of Positive Psychology, 1(2), 73–82. https://doi.org/10.1080/17439760500510676
+
+Toepfer, S. M., Cichy, K., & Peters, P. (2012). Letters of gratitude: Further evidence for author benefits. Journal of Happiness Studies, 13(1), 187–201. https://doi.org/10.1007/s10902-011-9257-7
+(as a secondary citation in Allen, 2018)
+
+Waters, L. (2012). Predicting job satisfaction: Contributions of individual gratitude and institutionalized gratitude. Psychology, 3(12), 1174–1176. https://doi.org/10.4236/psych.2012.312A173
+
+Watkins, P. C., Scheer, J., Ovnicek, M., & Kolts, R. (2006). The debt of gratitude: Dissociating gratitude and indebtedness. Cognition and Emotion, 20(2), 217–241. https://doi.org/10.1080/02699930500172291
+
+Wikipedia contributors. (n.d.). Social comparison theory. In Wikipedia. Retrieved May 15, 2025, from https://en.wikipedia.org/wiki/Social_comparison_theory
+
+
 
 # Market research
 
