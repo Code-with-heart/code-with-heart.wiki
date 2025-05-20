@@ -12,8 +12,6 @@ Here all the research for this project is documented. The following pages contai
 # General HTWG research
 
 # Psychology literature review
-***
-## Literature review
 ## Foundations of Gratitude and Social Recognition: Insights from Contemporary Psychological Research
 ### The Science of Gratitude 
 
