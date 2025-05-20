@@ -11,9 +11,10 @@ Here all the research for this project is documented. The following pages contai
 
 # General HTWG research
 
-# Psychology & Business psychology research
+# Psychology literature review
 ***
 ## Literature review
+## Foundations of Gratitude and Social Recognition: Insights from Contemporary Psychological Research
 ### The Science of Gratitude 
 
 In the last two decades, the topic of gratitude has been researched more than ever before and has gained popularity — also due to its presence in the media. For this literature review, one paper is especially helpful: the white paper The Science of Gratitude by Summer Allen, Ph.D., published by the Greater Good Science Center at UC Berkeley (2018).
