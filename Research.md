@@ -16,6 +16,10 @@ Here all the research for this project is documented. The following pages contai
 ### The Science of Gratitude 
 
 In the last two decades, the topic of gratitude has been researched more than ever before and has gained popularity—also due to its presence in the media. For this literature review, one paper is especially helpful: the white paper The Science of Gratitude by Summer Allen, Ph.D., published by the Greater Good Science Center at UC Berkeley (2018).
+
+***
+
+
 The paper gives a clear and structured overview of the current state of gratitude research. It includes studies from multiple disciplines, mainly psychology, but also neuroscience, sociology, education, and medicine. It explains how gratitude can improve well-being, health, and social relationships.
 At the same time, the paper discusses situations where gratitude has limited or no effect. For instance, if expressions of gratitude are not perceived as sincere, the positive effects usually observed—such as improved relationship quality—may not occur. It also addresses possible negative effects of gratitude. For example, in some cases, gratitude can prevent people from taking necessary action—such as staying longer in unhealthy relationships or delaying recovery from substance abuse. In such situations, gratitude may reinforce harmful dynamics instead of supporting well-being. Furthermore the paper also shows which areas need more research. 
 Overall, the paper gives a clear and well-structured overview and is a useful starting point for understanding gratitude research. The paper served as the primary source for many of the following questions.
