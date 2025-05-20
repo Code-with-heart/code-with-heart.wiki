@@ -16,7 +16,7 @@ Here all the research for this project is documented. The following pages contai
 ## Literature review
 ### The Science of Gratitude 
 
-In the last two decades, the topic of gratitude has been researched more than ever before and has gained popularity—also due to its presence in the media. For this literature review, one paper is especially helpful: the white paper The Science of Gratitude by Summer Allen, Ph.D., published by the Greater Good Science Center at UC Berkeley (2018).
+In the last two decades, the topic of gratitude has been researched more than ever before and has gained popularity — also due to its presence in the media. For this literature review, one paper is especially helpful: the white paper The Science of Gratitude by Summer Allen, Ph.D., published by the Greater Good Science Center at UC Berkeley (2018).
 
 
 
@@ -25,7 +25,7 @@ The paper gives a clear and structured overview of the current state of gratitud
 
 
 
-At the same time, the paper discusses situations where gratitude has limited or no effect. For instance, if expressions of gratitude are not perceived as sincere, the positive effects usually observed—such as improved relationship quality—may not occur. It also addresses possible negative effects of gratitude. For example, in some cases, gratitude can prevent people from taking necessary action—such as staying longer in unhealthy relationships or delaying recovery from substance abuse. In such situations, gratitude may reinforce harmful dynamics instead of supporting well-being. Furthermore the paper also shows which areas need more research. 
+At the same time, the paper discusses situations where gratitude has limited or no effect. For instance, if expressions of gratitude are not perceived as sincere, the positive effects usually observed — such as improved relationship quality — may not occur. It also addresses possible negative effects of gratitude. For example, in some cases, gratitude can prevent people from taking necessary action—such as staying longer in unhealthy relationships or delaying recovery from substance abuse. In such situations, gratitude may reinforce harmful dynamics instead of supporting well-being. Furthermore the paper also shows which areas need more research. 
 
 
 
@@ -66,8 +66,61 @@ The paper also emphasizes the distinction between **scientific psychology** and 
 To distinguish scientifically grounded gratitude practices from popularized but untested approaches, the paper highlights three core interventions that have been validated in psychological research: gratitude journaling, gratitude letters, and mental subtraction.  
 
 
-Each technique — gratitude journaling, gratitude letters, and mental subtraction — has shown_ measurable psychological effects in experimental settings_. This includes **multiple interventions involving students at schools and universities**. Several studies were conducted with college student samples (e.g., Emmons & McCullough, Lyubomirsky et al., Toepfer & Cichy, Koo et al.), while Grant & Gino included both students and university staff, making these approaches **especially relevant** for educational app design and higher education contexts.
+Each technique — gratitude journaling, gratitude letters, and mental subtraction — has shown _measurable psychological effects in experimental settings_. This includes **multiple interventions involving students at schools and universities**. Several studies were conducted with college student samples (e.g., Emmons & McCullough, Lyubomirsky et al., Toepfer & Cichy, Koo et al.), while Grant & Gino included both students and university staff, making these approaches **especially relevant** for educational app design and higher education contexts.
 
+##### 2.3.1 Gratitude Journaling ("Counting Blessings")
+
+In this intervention, participants regularly list things they are grateful for — typically once daily or weekly. This helps shift attention toward positive aspects of life, fostering emotional regulation and well-being.
+
+**Empirical support:**
+
+* Emmons & McCullough (2003) found that participants who kept weekly gratitude journals reported fewer physical complaints and more optimism.
+* In a university setting, students who listed their blessings once per week showed greater increases in well-being than those who did so three times a week (Lyubomirsky et al., 2005). The less frequent practice appeared to sustain novelty and meaning longer. 
+
+-Gratitude and self esteem: 
+* Studies show that gratitude interventions like “counting blessings” can improve self-esteem (Rash, Matsuba, & Prkachin, 2011) and alleviate depressive symptoms, particularly in people with high initial depression (Harbaugh & Vasey, 2014)
+
+
+**Critical perspective:**
+Not all studies found strong effects. A smaller study comparing journaling with a "best possible self" exercise found that journaling _did not significantly increase positive affect_, while the visualization task did (Sheldon & Lyubomirsky, 2006). The authors suggest that (more frequent) journaling might be experienced as cognitively demanding or emotionally effortful. 
+
+##### 2.3.2 Gratitude Letters
+
+Participants write and sometimes deliver letters expressing gratitude to someone they have never properly thanked. The act of articulating appreciation — especially when shared—has been shown to improve well-being.
+
+**Empirical support:**
+
+* In a study with college students, writing a gratitude letter once a week for three weeks led to greater happiness and life satisfaction, and lower depression (Toepfer, Cichy & Peters, 2012).
+* Another experiment (Watkins et al., 2003) found that participants writing letters they intended to send experienced increases in positive affect. However, participants reflecting on someone they were grateful for — but without obligation to send the letter — benefited even more.
+
+**Critical perspective: **
+The latter finding suggests that **social anxiety** may reduce the effect when participants feel pressured to send their letter. Hence, the _intention_ to share gratitude might be less important than the _process_ of reflection and expression.
+
+##### 2.3.3 Mental Subtraction 
+
+This technique involves imagining how one's life would be different without a certain positive event, relationship, or outcome. It fosters appreciation by highlighting contingency and fragility. 
+
+** Empirical support: **
+
+Though less extensively studied than journaling or gratitude letters, mental subtraction has nonetheless demonstrated significant emotional impact in experimental designs (e.g., Koo et al., 2008; referenced in GGSC 2018). It has been shown to produce boosts in happiness and gratitude by drawing attention to what one might not have had—sharpening the perception of value and fortune through contrast. 
+
+
+These findings emphasize that while gratitude can be practiced in many ways, **the effectiveness of interventions depends on frequency, format, and personal context** — including individual disposition and emotional readiness. In higher education settings, journaling and letter-writing have proven especially promising, but must be applied thoughtfully and optionally to avoid emotional overload.
+
+### 3. Trainability and Stability of Gratitude in Everyday Contexts
+* To what extent is gratitude trainable and stable in daily life (e.g., at work)?
+
+Gratitude is a trainable skill that shows relative stability across daily settings, including the workplace.
+Interventions such as journaling, writing gratitude letters, or reflecting on positive experiences have been shown to increase both state and trait gratitude.
+Neuroscientific studies report that such interventions can lead to measurable changes in brain activity, particularly in the ventromedial prefrontal cortex (VMPFC)—a region associated with reward processing and moral cognition.
+
+### 4. What is the effect of gratitude on...
+#### 4.1 …psychological well-being, resilience, self-efficacy, motivation & productivity?
+
+* Grateful people are happier, more optimistic, and less depressed.
+
+
+Further content will be added shortly.
 
 
 
