@@ -95,7 +95,7 @@ Participants write and sometimes deliver letters expressing gratitude to someone
 **Critical perspective:**
 The latter finding suggests that **social anxiety** may reduce the effect when participants feel pressured to send their letter. Hence, the _intention_ to share gratitude might be less important than the _process_ of reflection and expression.
 
-##### 2.3.3 Mental Subtraction 
+#### 2.3.3 Mental Subtraction 
 
 This technique involves imagining how one's life would be different without a certain positive event, relationship, or outcome. It fosters appreciation by highlighting contingency and fragility. 
 
@@ -166,9 +166,13 @@ Experimental studies by Grant & Gino (2010) show that even brief expressions of 
 In practice, organizations like _Google_ have implemented peer recognition tools such as _gThanks_, which aim to **balance intrinsic motivation** (peer appreciation) with **light extrinsic incentives** (token-based rewards). While such systems have yet to be formally evaluated in peer-reviewed research, they reflect growing interest in scalable, socially grounded recognition models within workplace cultures.
 
 
+#### 5.2 When could peer recognition be harmful? 
 
-
-Further content will be added shortly.
+Poorly designed systems can lead to negative effects, such as:
+* **Social comparison and envy** – particularly when recognition is distributed unequally or publicly ((Wikipedia, Social Comparison Theory, referencing Festinger, 1954).).,
+* **Reduced intrinsic motivation** – especially when recognition feels externally controlled or instrumental, as described in self-determination theory and overjustification research (Deci, Koestner, & Ryan, 1999).
+* **Strategic behavior** – for instance, when recognition is used transactionally or competitively, especially in performance-based systems – may emerge due to social comparison costs, such as **increased cheating**, when pay or recognition is perceived as unequal (John, Loewenstein, & Rick, 2014, p. 108).
+Thus, peer recognition is psychologically most beneficial when it enhances **social worth**, supports **autonomy**, and reinforces **mutual respect** within a team or organization (Grant & Gino, 2010).
 
 
 
