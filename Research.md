@@ -24,7 +24,7 @@ The paper gives a clear and structured overview of the current state of gratitud
 
 
 
-At the same time, the paper discusses situations where gratitude has limited or no effect. For instance, if expressions of gratitude are not perceived as sincere, the positive effects usually observed — such as improved relationship quality — may not occur. It also addresses possible negative effects of gratitude. For example, in some cases, gratitude can prevent people from taking necessary action—such as staying longer in unhealthy relationships or delaying recovery from substance abuse. In such situations, gratitude may reinforce harmful dynamics instead of supporting well-being. Furthermore the paper also shows which areas need more research. 
+At the same time, the paper discusses situations where gratitude has limited or no effect. For instance, if expressions of gratitude are not perceived as sincere, the positive effects usually observed — such as improved relationship quality — may not occur. It also addresses possible negative effects of gratitude. For example, in some cases, gratitude can prevent people from taking necessary action — such as staying longer in unhealthy relationships or delaying recovery from substance abuse. In such situations, gratitude may reinforce harmful dynamics instead of supporting well-being. Furthermore the paper also shows which areas need more research. 
 
 
 
@@ -74,10 +74,8 @@ In this intervention, participants regularly list things they are grateful for �
 **Empirical support:**
 
 * Emmons & McCullough (2003) found that participants who kept weekly gratitude journals reported fewer physical complaints and more optimism.
-* In a university setting, students who listed their blessings once per week showed greater increases in well-being than those who did so three times a week (Lyubomirsky et al., 2005). The less frequent practice appeared to sustain novelty and meaning longer. 
-
--Gratitude and self esteem: 
-* Studies show that gratitude interventions like “counting blessings” can improve self-esteem (Rash, Matsuba, & Prkachin, 2011) and alleviate depressive symptoms, particularly in people with high initial depression (Harbaugh & Vasey, 2014)
+* In a university setting, students who listed their blessings once per week showed greater increases in well-being than those who did so three times a week (Lyubomirsky et al., 2005). The less frequent practice appeared to sustain novelty and meaning longer.  
+* Studies show that gratitude interventions like “counting blessings” can improve self-esteem (Rash, Matsuba, & Prkachin, 2011) and alleviate depressive symptoms, particularly in people with high initial depression (Harbaugh & Vasey, 2014). (-> gratitude & self esteem)
 
 
 **Critical perspective:**
