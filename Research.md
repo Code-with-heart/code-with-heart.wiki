@@ -12,16 +12,23 @@ Here all the research for this project is documented. The following pages contai
 # General HTWG research
 
 # Psychology & Business psychology research
+***
 ## Literature review
 ### The Science of Gratitude 
 
 In the last two decades, the topic of gratitude has been researched more than ever before and has gained popularity—also due to its presence in the media. For this literature review, one paper is especially helpful: the white paper The Science of Gratitude by Summer Allen, Ph.D., published by the Greater Good Science Center at UC Berkeley (2018).
 
-***
+
 
 
 The paper gives a clear and structured overview of the current state of gratitude research. It includes studies from multiple disciplines, mainly psychology, but also neuroscience, sociology, education, and medicine. It explains how gratitude can improve well-being, health, and social relationships.
+
+
+
 At the same time, the paper discusses situations where gratitude has limited or no effect. For instance, if expressions of gratitude are not perceived as sincere, the positive effects usually observed—such as improved relationship quality—may not occur. It also addresses possible negative effects of gratitude. For example, in some cases, gratitude can prevent people from taking necessary action—such as staying longer in unhealthy relationships or delaying recovery from substance abuse. In such situations, gratitude may reinforce harmful dynamics instead of supporting well-being. Furthermore the paper also shows which areas need more research. 
+
+
+
 Overall, the paper gives a clear and well-structured overview and is a useful starting point for understanding gratitude research. The paper served as the primary source for many of the following questions.
 
 The structure and focus of the following literature review are based on the corresponding project ticket. The comment titled “Exclusions Due to Scope and Relevance” is directly related and explains which topics were excluded and why.
@@ -48,8 +55,18 @@ Some psychologists distinguish between three levels of gratitude:
 Most empirical studies cited emphasize **trait** and **emotional gratitude**.  Gratitude is further considered by some as a _moral emotion_ and an _evolutionary adaptation_, likely rooted in reciprocal altruism and supported by findings in neuroscience and primate behavior.
 
 
+#### 2.2 Scientific Psychology vs. Pop Psychology 
+
+The paper also emphasizes the distinction between **scientific psychology** and **pseudo-science**. It notes that while gratitude is popular in pop psychology, only _interventions backed by empirical evidence_ — like **journaling**, **gratitude letters**, or **mental subtraction** — should be considered scientifically grounded.
+
+#### 2.3 Evidence-based Gratitude Interventions
+
+* What are journaling, gratitude letters, and mental subtraction – and how effective are they?
+
+To distinguish scientifically grounded gratitude practices from popularized but untested approaches, the paper highlights three core interventions that have been validated in psychological research: gratitude journaling, gratitude letters, and mental subtraction.  
 
 
+Each technique — gratitude journaling, gratitude letters, and mental subtraction — has shown_ measurable psychological effects in experimental settings_. This includes **multiple interventions involving students at schools and universities**. Several studies were conducted with college student samples (e.g., Emmons & McCullough, Lyubomirsky et al., Toepfer & Cichy, Koo et al.), while Grant & Gino included both students and university staff, making these approaches **especially relevant** for educational app design and higher education contexts.
 
 
 
