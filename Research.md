@@ -93,14 +93,14 @@ Participants write and sometimes deliver letters expressing gratitude to someone
 * In a study with college students, writing a gratitude letter once a week for three weeks led to greater happiness and life satisfaction, and lower depression (Toepfer, Cichy & Peters, 2012).
 * Another experiment (Watkins et al., 2003) found that participants writing letters they intended to send experienced increases in positive affect. However, participants reflecting on someone they were grateful for — but without obligation to send the letter — benefited even more.
 
-**Critical perspective: **
+**Critical perspective:**
 The latter finding suggests that **social anxiety** may reduce the effect when participants feel pressured to send their letter. Hence, the _intention_ to share gratitude might be less important than the _process_ of reflection and expression.
 
 ##### 2.3.3 Mental Subtraction 
 
 This technique involves imagining how one's life would be different without a certain positive event, relationship, or outcome. It fosters appreciation by highlighting contingency and fragility. 
 
-** Empirical support: **
+**Empirical support:**
 
 Though less extensively studied than journaling or gratitude letters, mental subtraction has nonetheless demonstrated significant emotional impact in experimental designs (e.g., Koo et al., 2008; referenced in GGSC 2018). It has been shown to produce boosts in happiness and gratitude by drawing attention to what one might not have had—sharpening the perception of value and fortune through contrast. 
 
@@ -112,13 +112,25 @@ These findings emphasize that while gratitude can be practiced in many ways, **t
 
 Gratitude is a trainable skill that shows relative stability across daily settings, including the workplace.
 Interventions such as journaling, writing gratitude letters, or reflecting on positive experiences have been shown to increase both state and trait gratitude.
-Neuroscientific studies report that such interventions can lead to measurable changes in brain activity, particularly in the ventromedial prefrontal cortex (VMPFC)—a region associated with reward processing and moral cognition.
+Neuroscientific studies report that such interventions can lead to measurable changes in brain activity, particularly in the ventromedial prefrontal cortex (VMPFC)—a region associated with reward processing and moral cognition (GGSC 2018).
 
 ### 4. What is the effect of gratitude on...
-#### 4.1 …psychological well-being, resilience, self-efficacy, motivation & productivity?
+#### 4.1 …psychological well-being, resilience, self-efficacy, motivation & productivity? 
 
-* Grateful people are happier, more optimistic, and less depressed.
+* Grateful people are happier, more optimistic, and less depressed (GGSC 2018).
+* Gratitude is linked to resilience after trauma, better self-esteem, and reduced burnout (GGSC 2018).
+* It enhances sleep quality, supports healthier habits, and increases life satisfaction (GGSC 2018).
+* Gratitude also improves coping strategies, such as seeking support and reframing adversity positively (Fredrickson's broaden-and-build theory) (GGSC 2018).
 
+#### 4.2 ...organizational settings? 
+
+While research is still emerging, gratitude appears to:
+
+* Enhance **job satisfaction**, especially when integrated into organizational culture.
+* Predict **prosocial behavior at work**, like helping colleagues and volunteering for tasks.
+* Foster better **leader-employee relationships**, especially when appreciation is part of leadership practices.
+
+Specific interventions—like “counting blessings” or gratitude letters—have been tested in workplaces (e.g., schools, hospitals, call centers) and led to **increased engagement**, **reduced stress**, and **better performance** (GGSC White Paper (Allen, 2018); Grant & Gino (2010)).
 
 Further content will be added shortly.
 
