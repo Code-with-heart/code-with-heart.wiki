@@ -155,6 +155,17 @@ Peer recognition refers to the act of receiving appreciation or acknowledgment f
 
 #### 5.1 Differences between extrinsic and intrinsic recognition 
 
+* **Intrinsic recognition** is experienced when appreciation aligns with a person’s internal values or sense of meaning. It supports **self-determined motivation** and contributes to sustainable well-being.
+* **Extrinsic recognition**, by contrast, is linked to external rewards (e.g., monetary bonuses, public praise) and can undermine motivation if perceived as manipulative, unfair, or contingent on performance alone.
+
+Peer recognition systems are most effective when they combine **genuine, timely, and personally meaningful appreciation** with **moderate, non-contingent rewards**. The GGSC White Paper emphasizes that recognition works best when it is **authentic**, occurs **close in time** to the appreciated action, and **resonates personally** with the recipient.
+
+
+Experimental studies by Grant & Gino (2010) show that even brief expressions of gratitude can significantly increase prosocial behavior, mediated by feelings of **social worth** rather than external incentives. This highlights the importance of **communal over instrumental motivation**.
+
+In practice, organizations like _Google_ have implemented peer recognition tools such as _gThanks_, which aim to **balance intrinsic motivation** (peer appreciation) with **light extrinsic incentives** (token-based rewards). While such systems have yet to be formally evaluated in peer-reviewed research, they reflect growing interest in scalable, socially grounded recognition models within workplace cultures.
+
+
 
 
 Further content will be added shortly.
