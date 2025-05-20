@@ -149,7 +149,7 @@ In Work and Organizational Psychology (WOP), gratitude is considered a **moral e
 The multilevel model of gratitude proposed by Fehr et al. distinguishes between episodic, persistent, and collective gratitude, each influencing individual and organizational outcomes in different ways. (Fehr, R., Fulmer, A., Awtrey, E., & Miller, J. (2017). The grateful workplace: A multilevel model of gratitude in organizations. Academy of Management Review, 42(2), 361–381.; (as a secondary citation in the GGSC White Paper, Allen, 2018)).
 
 
-### What does „peer recognition“ mean from a psychological perspective?
+### 5. What does „peer recognition“ mean from a psychological perspective?
 
 Peer recognition refers to the act of receiving appreciation or acknowledgment from colleagues or equals, rather than from authority figures. Psychologically, it functions as a **form of social reward** and satisfies basic human needs for **relatedness, competence, and being valued** (cf. Grant & Gino, 2010; GGSC 2018).
 
