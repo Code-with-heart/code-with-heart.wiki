@@ -68,7 +68,7 @@ To distinguish scientifically grounded gratitude practices from popularized but 
 
 Each technique — gratitude journaling, gratitude letters, and mental subtraction — has shown _measurable psychological effects in experimental settings_. This includes **multiple interventions involving students at schools and universities**. Several studies were conducted with college student samples (e.g., Emmons & McCullough, Lyubomirsky et al., Toepfer & Cichy, Koo et al.), while Grant & Gino included both students and university staff, making these approaches **especially relevant** for educational app design and higher education contexts.
 
-##### 2.3.1 Gratitude Journaling ("Counting Blessings")
+#### 2.3.1 Gratitude Journaling ("Counting Blessings")
 
 In this intervention, participants regularly list things they are grateful for — typically once daily or weekly. This helps shift attention toward positive aspects of life, fostering emotional regulation and well-being.
 
@@ -84,7 +84,7 @@ In this intervention, participants regularly list things they are grateful for �
 **Critical perspective:**
 Not all studies found strong effects. A smaller study comparing journaling with a "best possible self" exercise found that journaling _did not significantly increase positive affect_, while the visualization task did (Sheldon & Lyubomirsky, 2006). The authors suggest that (more frequent) journaling might be experienced as cognitively demanding or emotionally effortful. 
 
-##### 2.3.2 Gratitude Letters
+#### 2.3.2 Gratitude Letters
 
 Participants write and sometimes deliver letters expressing gratitude to someone they have never properly thanked. The act of articulating appreciation — especially when shared—has been shown to improve well-being.
 
@@ -131,6 +131,32 @@ While research is still emerging, gratitude appears to:
 * Foster better **leader-employee relationships**, especially when appreciation is part of leadership practices.
 
 Specific interventions—like “counting blessings” or gratitude letters—have been tested in workplaces (e.g., schools, hospitals, call centers) and led to **increased engagement**, **reduced stress**, and **better performance** (GGSC White Paper (Allen, 2018); Grant & Gino (2010)).
+
+#### 4.3 Are there valid studies on job satisfaction, motivation, or team cohesion?
+
+Yes:
+* Gratitude correlates positively with *job satisfaction* (Waters, 2012).
+* It boosts *team morale and cohesion* by reinforcing communal bonds (GGSC 2018).
+* Employees who feel appreciated show more *organizational citizenship behaviors* — actions beyond formal job duties (GGSC 2018).
+* Receiving gratitude improves perceived social worth, increasing motivation and collaboration (Grant & Gino, 2010; GGSC 2018).
+
+#### 4.4 How is gratitude conceptualized in Work & Organizational Psychology (WOP)?
+
+In Work and Organizational Psychology (WOP), gratitude is considered a **moral emotion** that:
+* Reinforces reciprocity and mutual respect,
+* Serves as intrinsic motivation rather than extrinsic reward,
+* And is increasingly seen as part of positive organizational scholarship and well-being frameworks.
+
+The multilevel model of gratitude proposed by Fehr et al. distinguishes between episodic, persistent, and collective gratitude, each influencing individual and organizational outcomes in different ways. (Fehr, R., Fulmer, A., Awtrey, E., & Miller, J. (2017). The grateful workplace: A multilevel model of gratitude in organizations. Academy of Management Review, 42(2), 361–381.; (as a secondary citation in the GGSC White Paper, Allen, 2018)).
+
+
+### What does „peer recognition“ mean from a psychological perspective?
+
+Peer recognition refers to the act of receiving appreciation or acknowledgment from colleagues or equals, rather than from authority figures. Psychologically, it functions as a **form of social reward** and satisfies basic human needs for **relatedness, competence, and being valued** (cf. Grant & Gino, 2010; GGSC 2018).
+
+#### 5.1 Differences between extrinsic and intrinsic recognition 
+
+
 
 Further content will be added shortly.
 
