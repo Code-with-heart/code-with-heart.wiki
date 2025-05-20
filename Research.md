@@ -199,14 +199,14 @@ Lyubomirsky, S., Sheldon, K. M., & Schkade, D. (2005). Pursuing happiness: The a
 Rash, J. A., Matsuba, M. K., & Prkachin, K. M. (2011). Gratitude and well-being: Who benefits the most from a gratitude intervention? Applied Psychology: Health and Well-Being, 3(3), 350–369. [doi](https://doi.org/10.1111/j.1758-0854.2011.01058.x)
 (as a secondary citation in Allen, 2018)
 
-Sheldon, K. M., & Lyubomirsky, S. (2006). How to increase and sustain positive emotion: The effects of expressing gratitude and visualizing best possible selves. The Journal of Positive Psychology, 1(2), 73–82. https://doi.org/10.1080/17439760500510676
+Sheldon, K. M., & Lyubomirsky, S. (2006). How to increase and sustain positive emotion: The effects of expressing gratitude and visualizing best possible selves. The Journal of Positive Psychology, 1(2), 73–82. [doi](https://doi.org/10.1080/17439760500510676)
 
-Toepfer, S. M., Cichy, K., & Peters, P. (2012). Letters of gratitude: Further evidence for author benefits. Journal of Happiness Studies, 13(1), 187–201. https://doi.org/10.1007/s10902-011-9257-7
+Toepfer, S. M., Cichy, K., & Peters, P. (2012). Letters of gratitude: Further evidence for author benefits. Journal of Happiness Studies, 13(1), 187–201. [doi](https://doi.org/10.1007/s10902-011-9257-7)
 (as a secondary citation in Allen, 2018)
 
-Waters, L. (2012). Predicting job satisfaction: Contributions of individual gratitude and institutionalized gratitude. Psychology, 3(12), 1174–1176. https://doi.org/10.4236/psych.2012.312A173
+Waters, L. (2012). Predicting job satisfaction: Contributions of individual gratitude and institutionalized gratitude. Psychology, 3(12), 1174–1176. [doi](https://doi.org/10.4236/psych.2012.312A173)
 
-Watkins, P. C., Scheer, J., Ovnicek, M., & Kolts, R. (2006). The debt of gratitude: Dissociating gratitude and indebtedness. Cognition and Emotion, 20(2), 217–241. https://doi.org/10.1080/02699930500172291
+Watkins, P. C., Scheer, J., Ovnicek, M., & Kolts, R. (2006). The debt of gratitude: Dissociating gratitude and indebtedness. Cognition and Emotion, 20(2), 217–241. [doi](https://doi.org/10.1080/02699930500172291)
 
 Wikipedia contributors. (n.d.). Social comparison theory. In Wikipedia. Retrieved May 15, 2025, from https://en.wikipedia.org/wiki/Social_comparison_theory
 
