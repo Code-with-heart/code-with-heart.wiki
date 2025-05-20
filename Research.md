@@ -3,7 +3,7 @@ Here all the research for this project is documented. The following pages contai
 ##### Table of Contents  
 * [Technical regarding the HTWG](#technical-research-regarding-the-HTWG)
 * [General HTWG research](#General-HTWG-research) 
-* [Psychology & Business-psychology research](#psychology--business-psychology-research) 
+* [Psychology Literature Review](#Psychology-Literature-Review) 
 * [Market research](#market-research) 
 * [Target groups](#target-groups) 
 
