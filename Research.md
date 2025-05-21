@@ -466,3 +466,6 @@ A: Maybe; I’d mostly like to thank them privately. I’d rather be able to fil
 Q: What would be important for you to feel comfortable using the system? \
 A: I think the most important things would be privacy and anonymity. I would like to be able to post or express my gratitude quietly.
 I’m afraid of unfair or targeted consequences if I were to submit some sort of complaint. Also, I don’t want to receive preferential treatment if I express gratitude.
+
+Q: What do you think about a reward system? Would it motivate you or scare you off? \
+A: I dislike the idea of a point-based system, and I also see issues concerning privacy and public posts. I would, however, like to have a like/dislike feature where people can vote or show agreement—for example, likes on comments.
