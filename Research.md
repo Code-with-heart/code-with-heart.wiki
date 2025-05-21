@@ -452,3 +452,17 @@ Quellen: https://www.happify.com/
 2. **“Public recognition strengthens community”** – A public post enhances the sense of belonging.
 3. **“Low-entry barriers drive usage”** – The simpler the access, the higher the participation.
 4. **“Rewarding behaviour increases motivation”** – A desirable reward is a high motivational factor.
+
+## Interview: 
+Q: Did you ever have the desire to express gratitude toward a university staff member? If so, what was the occasion?
+A: Yes, a member of the university administration office was really helpful and kind to me.
+
+Q: Did you do it? If yes, how?
+A: Yes. I thanked them in person.
+
+Q: If there were a platform or system that allowed you to express your gratitude, do you think you would use it?
+A: Maybe; I’d mostly like to thank them privately. I’d rather be able to file complaints.
+
+Q: What would be important for you to feel comfortable using the system?
+A: I think the most important things would be privacy and anonymity. I would like to be able to post or express my gratitude quietly.
+I’m afraid of unfair or targeted consequences if I were to submit some sort of complaint. Also, I don’t want to receive preferential treatment if I express gratitude.
