@@ -1,7 +1,7 @@
 Here all the research for this project is documented. The following pages contain the following information:
 
 ##### Table of Contents  
-* [Technical regarding the HTWG](#technical-research-regarding-the-HTWG)
+* [Technical research regarding the HTWG](#technical-research-regarding-the-HTWG)
 * [General HTWG research](#General-HTWG-research) 
 * [Psychology Literature Review](#Psychology-Literature-Review) 
 * [Market research](#market-research) 
